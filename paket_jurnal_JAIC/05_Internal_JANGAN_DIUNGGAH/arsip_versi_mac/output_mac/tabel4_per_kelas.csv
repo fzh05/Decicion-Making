@@ -1,0 +1,6 @@
+,Presisi,Recall,F1,Jumlah
+0: Tidak/sangat ringan (<5 mm),0.7453,0.7015,0.7227,392
+1: Ringan (5-20 mm),0.45,0.4661,0.4579,251
+2: Sedang (20-50 mm),0.1959,0.2375,0.2147,80
+3: Lebat (>=50 mm),0.0,0.0,0.0,7
+Rata-rata makro,0.3478,0.3513,0.3488,730

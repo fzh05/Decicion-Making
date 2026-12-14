@@ -1,0 +1,9 @@
+{
+ "n_seed": 30,
+ "xgb_lebih_tinggi_dari_rf_validasi": 15,
+ "rf_lebih_tinggi_dari_xgb_uji": 30,
+ "baseline_persistensi_uji": 0.3511451642409952,
+ "rf_di_atas_persistensi_uji": 30,
+ "xgb_di_atas_persistensi_uji": 13,
+ "svm_tidak_bergantung_random_state": true
+}

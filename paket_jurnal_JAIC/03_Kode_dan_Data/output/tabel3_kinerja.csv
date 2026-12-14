@@ -1,0 +1,5 @@
+Model,Val. akurasi,Val. macro-F1,Uji akurasi,Uji macro-F1,Uji weighted-F1,Uji recall (makro)
+Random Forest,0.6795,0.3695,0.5904,0.3798,0.5948,0.3815
+XGBoost,0.6795,0.3861,0.5671,0.3558,0.5726,0.3589
+SVM (RBF),0.6356,0.3688,0.5068,0.3436,0.5452,0.3439
+Baseline mayoritas,0.6822,0.2028,0.537,0.1747,0.3752,0.25

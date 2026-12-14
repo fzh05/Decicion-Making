@@ -1,0 +1,277 @@
+TY  - JOUR
+AU  - Abiola, O. L.
+AU  - Abayomi, O. S.
+AU  - Olugbenga, A. O.
+AU  - Omoyeni, O. T.
+AU  - Ademola, A. A.
+TI  - Daily rainfall prediction in Lagos using logistic regression, random forest, and support vector machine with web development
+T2  - African Scientific Reports
+VL  - 5
+IS  - 3
+SP  - 541
+PY  - 2026
+DO  - 10.46481/asr.2026.5.3.541
+ER  - 
+
+TY  - JOUR
+AU  - Hidayat, R.
+TI  - Analyzing the performance of machine learning architectures in predicting Padang's precipitation
+T2  - Inferensi
+VL  - 9
+IS  - 1
+SP  - 41
+EP  - 52
+PY  - 2026
+DO  - 10.12962/j27213862.v9i1.9455
+ER  - 
+
+TY  - JOUR
+AU  - Wasono, A.
+AU  - Sari, Y. K.
+AU  - Sangkawati, S.
+AU  - Nugroho, H.
+TI  - Analisis debit banjir berdasarkan data curah hujan pada DAS Sekampung menggunakan pemodelan HEC-HMS
+T2  - Agregat
+VL  - 7
+IS  - 2
+SP  - 686
+EP  - 692
+PY  - 2022
+ER  - 
+
+TY  - JOUR
+AU  - Mashuri
+AU  - Mardika, M. G. I.
+AU  - Fiqri, M. J. R.
+TI  - Studi persebaran banjir menggunakan software HEC-RAS 2D v6.2 hulu DAS Way Sekampung (studi kasus: Sungai Way Mincang)
+T2  - Paduraksa: Jurnal Teknik Sipil Universitas Warmadewa
+VL  - 12
+IS  - 1
+SP  - 97
+EP  - 105
+PY  - 2023
+DO  - 10.22225/pd.12.1.6105.97-105
+ER  - 
+
+TY  - JOUR
+AU  - Ramadani, A. A. M.
+AU  - Wijayanto, D.
+TI  - Classification of daily rainfall using XGBoost on imbalanced data in the Special Region of Yogyakarta
+T2  - Jurnal Teknoif Teknik Informatika Institut Teknologi Padang
+VL  - 14
+IS  - 1
+SP  - 59
+EP  - 67
+PY  - 2026
+DO  - 10.21063/jtif.2026.V14.1.59-67
+ER  - 
+
+TY  - JOUR
+AU  - He, H.
+AU  - Garcia, E. A.
+TI  - Learning from imbalanced data
+T2  - IEEE Transactions on Knowledge and Data Engineering
+VL  - 21
+IS  - 9
+SP  - 1263
+EP  - 1284
+PY  - 2009
+DO  - 10.1109/TKDE.2008.239
+ER  - 
+
+TY  - JOUR
+AU  - Dharmayasa, I. G. N. P.
+AU  - Simatupang, C. A.
+AU  - Sinaga, D. M.
+TI  - NASA Power's: An alternative rainfall data resources for hydrology research and planning activities in Bali Island, Indonesia
+T2  - Journal of Infrastructure Planning and Engineering
+VL  - 1
+IS  - 1
+SP  - 1
+EP  - 7
+PY  - 2022
+DO  - 10.22225/jipe.1.1.2022.1-7
+ER  - 
+
+TY  - CPAPER
+AU  - Darman, L. P.
+AU  - Januhariadi
+AU  - Yudha, M. P.
+AU  - Aslan
+TI  - Assessment of NASA POWER reanalysis products as data resources alternative for weather monitoring in West Sumbawa, Indonesia
+T2  - E3S Web of Conferences
+VL  - 485
+SP  - 06006
+PY  - 2024
+DO  - 10.1051/e3sconf/202448506006
+ER  - 
+
+TY  - JOUR
+AU  - Gelaro, R.
+AU  - McCarty, W.
+AU  - Suárez, M. J.
+AU  - Todling, R.
+AU  - Molod, A.
+AU  - Takacs, L.
+AU  - Randles, C. A.
+AU  - Darmenov, A.
+AU  - Bosilovich, M. G.
+AU  - Reichle, R.
+AU  - Wargan, K.
+AU  - Coy, L.
+AU  - Cullather, R.
+AU  - Draper, C.
+AU  - Akella, S.
+AU  - Buchard, V.
+AU  - Conaty, A.
+AU  - da Silva, A. M.
+AU  - Gu, W.
+AU  - Kim, G.-K.
+AU  - Koster, R.
+AU  - Lucchesi, R.
+AU  - Merkova, D.
+AU  - Nielsen, J. E.
+AU  - Partyka, G.
+AU  - Pawson, S.
+AU  - Putman, W.
+AU  - Rienecker, M.
+AU  - Schubert, S. D.
+AU  - Sienkiewicz, M.
+AU  - Zhao, B.
+TI  - The Modern-Era Retrospective Analysis for Research and Applications, Version 2 (MERRA-2)
+T2  - Journal of Climate
+VL  - 30
+IS  - 14
+SP  - 5419
+EP  - 5454
+PY  - 2017
+DO  - 10.1175/JCLI-D-16-0758.1
+ER  - 
+
+TY  - GOVDOC
+AU  - Badan Meteorologi, Klimatologi, dan Geofisika,
+TI  - Peraturan BMKG Nomor 9 Tahun 2010 tentang Prosedur Standar Operasional Pelaksanaan Peringatan Dini, Pelaporan, dan Diseminasi Informasi Cuaca Ekstrim
+CY  - Jakarta
+PY  - 2010
+UR  - https://pasal.id/peraturan/perban/peraturan-bmkg-no-9-tahun-2010
+ER  - 
+
+TY  - JOUR
+AU  - Breiman, L.
+TI  - Random forests
+T2  - Machine Learning
+VL  - 45
+IS  - 1
+SP  - 5
+EP  - 32
+PY  - 2001
+DO  - 10.1023/A:1010933404324
+ER  - 
+
+TY  - CPAPER
+AU  - Chen, T.
+AU  - Guestrin, C.
+TI  - XGBoost: A scalable tree boosting system
+T2  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+SP  - 785
+EP  - 794
+PY  - 2016
+DO  - 10.1145/2939672.2939785
+ER  - 
+
+TY  - JOUR
+AU  - Cortes, C.
+AU  - Vapnik, V.
+TI  - Support-vector networks
+T2  - Machine Learning
+VL  - 20
+IS  - 3
+SP  - 273
+EP  - 297
+PY  - 1995
+DO  - 10.1007/BF00994018
+ER  - 
+
+TY  - JOUR
+AU  - Fiola, E.
+AU  - Neliyana, R.
+AU  - Rohmah, T. Y. R. N.
+AU  - Wisnubroto, M. S.
+AU  - Farid, F.
+TI  - Product quality classification based on machine learning in the quality control system of the laser metal deposition process
+T2  - Telcomatics
+VL  - 10
+IS  - 2
+SP  - 110
+EP  - 118
+PY  - 2025
+DO  - 10.37253/telcomatics.v10i2.11432
+ER  - 
+
+TY  - JOUR
+AU  - Syaputra, H. D.
+AU  - Wisnubroto, M. S.
+AU  - Farid, F.
+AU  - Ramadhan, H. S.
+AU  - Luthfi, D. R.
+TI  - Penerapan metode ensemble learning untuk prediksi churn customer pada layanan telekomunikasi
+T2  - Jurnal RESTIKOM: Riset Teknik Informatika dan Komputer
+VL  - 8
+IS  - 1
+SP  - 515
+EP  - 525
+PY  - 2026
+DO  - 10.52005/vj4thk71
+ER  - 
+
+TY  - JOUR
+AU  - Chawla, N. V.
+AU  - Bowyer, K. W.
+AU  - Hall, L. O.
+AU  - Kegelmeyer, W. P.
+TI  - SMOTE: Synthetic minority over-sampling technique
+T2  - Journal of Artificial Intelligence Research
+VL  - 16
+SP  - 321
+EP  - 357
+PY  - 2002
+DO  - 10.1613/jair.953
+ER  - 
+
+TY  - JOUR
+AU  - Pedregosa, F.
+AU  - Varoquaux, G.
+AU  - Gramfort, A.
+AU  - Michel, V.
+AU  - Thirion, B.
+AU  - Grisel, O.
+AU  - Blondel, M.
+AU  - Prettenhofer, P.
+AU  - Weiss, R.
+AU  - Dubourg, V.
+AU  - Vanderplas, J.
+AU  - Passos, A.
+AU  - Cournapeau, D.
+AU  - Brucher, M.
+AU  - Perrot, M.
+AU  - Duchesnay, E.
+TI  - Scikit-learn: Machine learning in Python
+T2  - Journal of Machine Learning Research
+VL  - 12
+SP  - 2825
+EP  - 2830
+PY  - 2011
+ER  - 
+
+TY  - JOUR
+AU  - Sokolova, M.
+AU  - Lapalme, G.
+TI  - A systematic analysis of performance measures for classification tasks
+T2  - Information Processing & Management
+VL  - 45
+IS  - 4
+SP  - 427
+EP  - 437
+PY  - 2009
+DO  - 10.1016/j.ipm.2009.03.002
+ER  - 

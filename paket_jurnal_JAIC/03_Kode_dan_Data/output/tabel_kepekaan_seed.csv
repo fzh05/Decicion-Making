@@ -1,0 +1,5 @@
+Model,Data,random_state 42,Rata-rata,Simpangan baku,Min,Maks
+Random Forest,Validasi,0.3695,0.3752,0.0114,0.3572,0.3959
+Random Forest,Uji,0.3798,0.3739,0.0054,0.3636,0.3905
+XGBoost,Validasi,0.3861,0.3744,0.0135,0.3525,0.4067
+XGBoost,Uji,0.3558,0.3519,0.0074,0.3395,0.3652
